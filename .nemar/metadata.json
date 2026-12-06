@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset of Electrophysiological signatures of temporal context in the bisection task",
-  "description": "Raw 64-channel BrainVision EEG recordings from two groups of 20 adults at LMU Munich performing auditory temporal bisection tasks. Experiment 1 manipulated stimulus spacing (positively vs negatively skewed), and Experiment 2 manipulated sample frequency (descending vs ascending). The dataset supports investigation of how temporal context modulates interval timing and its electrophysiological signatures.",
-  "methods_description": "EEG was recorded with a Brain Products BrainAmp amplifier and 64-electrode actiCAP at a 1000 Hz sampling rate, with FCz as the online reference. A VEOG channel was included. Participants performed auditory temporal bisection tasks in two experiments, with 39 valid recordings from 40 recruited participants.",
+  "description": "Raw 64-channel BrainVision EEG recordings from two independent cohorts of adults at LMU Munich performing auditory temporal bisection tasks. The study examines how temporal context modulates interval timing. Experiment 1 manipulated stimulus spacing (positively vs negatively skewed), and Experiment 2 manipulated sample frequency (descending vs ascending). The dataset contains 39 valid recordings from 40 recruited participants.",
+  "methods_description": "EEG was recorded with a Brain Products BrainAmp amplifier and an actiCAP 64-electrode montage at a 1000 Hz sampling rate, with FCz as the online reference. One channel (VEOG) recorded eye movements. Participants performed auditory temporal bisection tasks in two experiments with different context manipulations.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -86,7 +86,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "94b41fda5ac5f251966fdbb39c2c9b82067560390ead7d416d56a456ceec02d1"
+  "source_hash": "ef3b25b6db007881d4f37c35c9595adefb5a8e10e3df3fde6f5cf056e40f422c"
 }
