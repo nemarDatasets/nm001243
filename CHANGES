@@ -1,0 +1,4 @@
+1.0.0 2026-12-06
+  - Clean BIDS release (CC0-1.0) merging Experiment 1 (19 valid subjects: sub-e101..sub-e120 excluding sub-e115 missing .eeg upstream; task-bisectionexp1) and Experiment 2 (20 valid subjects: sub-e201..sub-e220; task-bisectionexp2) with unique subject IDs.
+  - Retyped VEOG (channel 32) from EEG to EOG across all 39 *_channels.tsv files and set EEGChannelCount=63, EOGChannelCount=1, EEGReference='FCz', PowerLineFrequency=50, and HardwareFilters across all 39 *_eeg.json files.
+  - Scrubbed .vmrk New Segment timestamps, .vhdr impedance timestamps, and *_scans.tsv acq_time fields; stripped UTF-8 BOMs and normalized CRLF line endings; fixed task events JSON Units='s'.

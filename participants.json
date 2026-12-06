@@ -1,0 +1,29 @@
+{
+  "participant_id": {
+    "Description": "Unique BIDS participant identifier across Experiment 1 (sub-e101..sub-e120) and Experiment 2 (sub-e201..sub-e220)"
+  },
+  "experiment": {
+    "Description": "Experiment cohort in Baykan et al. (2023)",
+    "Levels": {
+      "Experiment 1": "Stimulus spacing modulation (PS vs NS)",
+      "Experiment 2": "Sample frequency modulation (DF vs AF)"
+    }
+  },
+  "original_subject_id": {
+    "Description": "Original per-experiment subject directory label upstream (both experiments used sub-001..sub-020 for distinct individuals)"
+  },
+  "age": {
+    "Description": "Participant age",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Biological sex",
+    "Levels": {
+      "F": "Female",
+      "M": "Male"
+    }
+  },
+  "paper_analysis_status": {
+    "Description": "Behavioral/ERP inclusion status noted in README and doi:10.1007/s00221-023-06670-1"
+  }
+}

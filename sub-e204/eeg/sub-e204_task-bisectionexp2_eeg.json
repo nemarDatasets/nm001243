@@ -1,0 +1,27 @@
+{
+  "TaskName": "Temporal Bisection Experiment 2",
+  "Manufacturer": "Brain Products",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 5233.08,
+  "RecordingType": "continuous",
+  "EEGReference": "FCz",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 63,
+  "EOGChannelCount": 1,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "HardwareFilters": {
+    "Highpass": {
+      "CutoffFrequency": 0.015915494309189534,
+      "TimeConstant": 10
+    },
+    "Lowpass": {
+      "CutoffFrequency": 1000.0
+    }
+  }
+}

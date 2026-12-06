@@ -1,0 +1,34 @@
+{
+  "Name": "Dataset of Electrophysiological signatures of temporal context in the bisection task",
+  "Version": "1.0.0",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Cemre Baykan",
+    "Xiuna Zhu",
+    "Artyom Zinchenko",
+    "Hermann J. Müller",
+    "Zhuanghua Shi"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.12751/g-node.7snfwg",
+      "URL": "https://doi.gin.g-node.org/10.12751/g-node.7snfwg"
+    }
+  ],
+  "EthicsApprovals": [
+    "The study was approved by the Ethics Board of the Department of Psychology at LMU Munich.",
+    "All participants provided written informed consent before their participation.",
+    "All participants were naive to the purpose of the study and gave written informed consent before the formal experiment."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.gin.g-node.org/10.12751/g-node.7snfwg",
+    "https://doi.org/10.1007/s00221-023-06670-1"
+  ],
+  "Funding": [
+    "DFG, SH166/3-2",
+    "DAAD, 57440921"
+  ],
+  "Acknowledgements": "This study was supported by German Science Foundation (DFG) research grants SH 166/ 3-2 to Z.S. and DAAD scholarship 57440921 to C.B."
+}
