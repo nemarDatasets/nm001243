@@ -1,6 +1,6 @@
 {
   "Name": "Dataset of Electrophysiological signatures of temporal context in the bisection task",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",

@@ -86,8 +86,8 @@
       "Stimulus/S225": "Condition NS target 5 'long' response cue",
       "Stimulus/S226": "Condition NS target 6 'long' response cue",
       "Stimulus/S227": "Condition NS target 7 'long' response cue",
-      "Stimulus/S248": "BrainVision stimulus trigger Stimulus/S248",
-      "Stimulus/S249": "BrainVision stimulus trigger Stimulus/S249"
+      "Stimulus/S248": "not documented upstream",
+      "Stimulus/S249": "not documented upstream"
     }
   },
   "value": {

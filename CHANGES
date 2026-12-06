@@ -1,3 +1,7 @@
+1.0.1 2026-12-06
+  - Corrected sub-e107 paper_analysis_status to 'included' in participants.tsv (Experiment 1's excluded participant is upstream sub-015, absent from tree) and documented provenance from upstream per-experiment README files in participants.json.
+  - Marked undocumented BrainVision stimulus triggers (including S248/S249 and Exp 2 S 1..S 10, S101..S109, S246..S249) as 'not documented upstream' in task-bisectionexp1_events.json and task-bisectionexp2_events.json.
+
 1.0.0 2026-12-06
   - Clean BIDS release (CC0-1.0) merging Experiment 1 (19 valid subjects: sub-e101..sub-e120 excluding sub-e115 missing .eeg upstream; task-bisectionexp1) and Experiment 2 (20 valid subjects: sub-e201..sub-e220; task-bisectionexp2) with unique subject IDs.
   - Retyped VEOG (channel 32) from EEG to EOG across all 39 *_channels.tsv files and set EEGChannelCount=63, EOGChannelCount=1, EEGReference='FCz', PowerLineFrequency=50, and HardwareFilters across all 39 *_eeg.json files.

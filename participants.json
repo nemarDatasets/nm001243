@@ -24,6 +24,6 @@
     }
   },
   "paper_analysis_status": {
-    "Description": "Behavioral/ERP inclusion status noted in README and doi:10.1007/s00221-023-06670-1"
+    "Description": "Behavioral/ERP inclusion status from the upstream per-experiment README files (Experiment 1/README: Participant 15 excluded, absent from tree so all 19 released Exp. 1 subjects are included; Experiment 2/README: Participants 7, 13, and 18 excluded) and doi:10.1007/s00221-023-06670-1"
   }
 }
