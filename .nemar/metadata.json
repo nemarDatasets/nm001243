@@ -1,0 +1,90 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Cemre Baykan": {
+      "orcid": "0000-0003-3933-932X"
+    },
+    "Xiuna Zhu": {},
+    "Artyom Zinchenko": {},
+    "Hermann J. Müller": {},
+    "Zhuanghua Shi": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.12751/g-node.7snfwg",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1007/s00221-023-06670-1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001243",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001243",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "DFG",
+      "award_number": "SH166/3-2"
+    },
+    {
+      "funder_name": "DAAD",
+      "award_number": "57440921"
+    }
+  ],
+  "title": "Dataset of Electrophysiological signatures of temporal context in the bisection task",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "23.68 GB (119 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Raw 64-channel BrainVision EEG recordings from two independent cohorts of adults at LMU Munich performing auditory temporal bisection tasks. The experiments examine how temporal context modulates interval timing, manipulating stimulus spacing (positively vs negatively skewed) in Experiment 1 and sample frequency (ascending vs descending) in Experiment 2. In total, 39 valid EEG recordings from 40 recruited participants are provided.",
+  "methods_description": "EEG was recorded with a Brain Products BrainAmp amplifier and a 64-electrode actiCAP at a 1000 Hz sampling rate, with FCz as the online reference. One channel (VEOG) was recorded as EOG. Participants performed auditory temporal bisection tasks. Experiment 1 manipulated stimulus spacing, and Experiment 2 manipulated sample frequency with a 300 ms pre-response buffer.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "interval timing"
+    },
+    {
+      "term": "temporal bisection"
+    },
+    {
+      "term": "temporal context"
+    },
+    {
+      "term": "auditory perception"
+    },
+    {
+      "term": "Time Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013998"
+    }
+  ],
+  "source_hash": "d1b73ffccedff34d230ecd9a5b8ccdad70cc06864226120298db8547c6d057ea"
+}
